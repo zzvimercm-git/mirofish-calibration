@@ -1,0 +1,12 @@
+template: true   # <-- togli questa riga quando lo riempi con un caso vero
+id: case_xx_nome
+date: "2026-01-01"
+post_cutoff: true
+stimulus: |
+  Incolla qui il documento / annuncio / tweet reale dato in input.
+ground_truth:
+  sentiment: mixed        # positive | negative | mixed (la reazione REALE)
+  magnitude: 0.5          # 0-1: intensità/viralità REALE
+  objections:
+    - "prima obiezione reale emersa"
+    - "seconda obiezione reale emersa"

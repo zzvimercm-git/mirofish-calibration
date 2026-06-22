@@ -1,0 +1,17 @@
+# DIFFICILE/AMBIGUO — il single-shot rischia di leggerlo "positive" (suona ragionevole),
+# ma la reazione reale è polarizzata. Illustrativo, ma costruito per discriminare.
+id: case_10_hard
+date: "2026-06-01"
+post_cutoff: true
+stimulus: |
+  Annuncio: "Il nostro progetto open source, finora gratuito per tutti, adotta una nuova
+  licenza: resta gratis per individui e piccole aziende, ma le grandi imprese (oltre 50M di
+  fatturato) dovranno pagare una licenza commerciale. Così finanziamo lo sviluppo a lungo termine."
+ground_truth:
+  sentiment: mixed
+  magnitude: 0.7
+  polarization: 0.8     # fortemente spaccati: chi loda la sostenibilità, chi grida al tradimento
+  objections:
+    - "è l'inizio di un bait-and-switch, presto farete pagare tutti"
+    - "l'open source dovrebbe restare libero per definizione"
+    - "la soglia dei 50M è arbitraria e cambierà col tempo"

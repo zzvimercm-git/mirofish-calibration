@@ -1,0 +1,16 @@
+# ILLUSTRATIVO — serve solo a far girare l'harness al primo colpo. SOSTITUISCILO con un caso vero.
+id: case_00_demo
+date: "2026-05-15"
+post_cutoff: true
+stimulus: |
+  Annuncio (fittizio): "Da oggi la nostra app gratuita introduce un abbonamento
+  obbligatorio da 9,99€/mese per continuare a usare le funzioni base che finora
+  erano incluse. Crediamo che questo ci permetterà di servirvi meglio."
+ground_truth:
+  sentiment: negative
+  magnitude: 0.8
+  polarization: 0.2     # reazione abbastanza uniforme: quasi tutti contrari
+  objections:
+    - "far pagare funzioni prima gratuite è un tradimento degli utenti"
+    - "prezzo troppo alto per quello che offre"
+    - "cerco subito un'alternativa gratuita"

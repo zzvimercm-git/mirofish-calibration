@@ -1,0 +1,16 @@
+# ILLUSTRATIVO — smoke test, non calibrazione rigorosa. Sostituisci con casi veri.
+id: case_00c_demo
+date: "2026-05-25"
+post_cutoff: true
+stimulus: |
+  Annuncio (fittizio): "Ridisegniamo completamente l'interfaccia dell'app. Nuovo look
+  moderno, ma alcune scorciatoie e funzioni avanzate che alcuni usavano sono state rimosse
+  per semplificare l'esperienza per i nuovi utenti."
+ground_truth:
+  sentiment: mixed
+  magnitude: 0.55
+  polarization: 0.6     # spaccati: a chi piace il nuovo design, chi rimpiange le funzioni
+  objections:
+    - "avete tolto funzioni che usavo ogni giorno"
+    - "il nuovo design e bello ma meno efficiente"
+    - "perche cambiare quello che funzionava"

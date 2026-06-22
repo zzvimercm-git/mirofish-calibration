@@ -1,0 +1,13 @@
+# ILLUSTRATIVO — smoke test, non calibrazione rigorosa. Sostituisci con casi veri.
+id: case_00b_demo
+date: "2026-05-20"
+post_cutoff: true
+stimulus: |
+  Annuncio (fittizio): "Da oggi la nostra app raddoppia gratis lo spazio cloud
+  per tutti gli utenti esistenti, senza alcun aumento di prezzo. Grazie per esserci."
+ground_truth:
+  sentiment: positive
+  magnitude: 0.6
+  polarization: 0.15    # quasi tutti contenti, pochissimi scettici
+  objections:
+    - "speriamo non sia una scusa per aumentare i prezzi dopo"

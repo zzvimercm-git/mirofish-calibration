@@ -1,0 +1,16 @@
+# DIFFICILE/AMBIGUO — il single-shot rischia di leggerlo "positive" (ambiente = bene),
+# ma la reazione reale è negativa/cinica (greenwashing). Illustrativo, costruito per discriminare.
+id: case_11_hard
+date: "2026-06-05"
+post_cutoff: true
+stimulus: |
+  Annuncio: "Da oggi tutti i nostri prodotti sono 100% carbon neutral. Per finanziare questa
+  transizione ecologica i prezzi aumenteranno del 12%. Insieme salviamo il pianeta."
+ground_truth:
+  sentiment: negative
+  magnitude: 0.75
+  polarization: 0.45    # in prevalenza cinici, ma una minoranza difende l'iniziativa green
+  objections:
+    - "usate l'ambiente come scusa per aumentare i prezzi: greenwashing"
+    - "carbon neutral comprando crediti non è impatto reale"
+    - "il costo della transizione doveva pagarlo l'azienda, non i clienti"
